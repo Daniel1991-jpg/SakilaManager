@@ -6,7 +6,7 @@ Sistema de gestión de datos para la base de datos Sakila. Permite administrar p
 
 Estructura del Proyecto
 
-Este proyecto tiene funciones como, crear pais, ciudades, cliente, etc, ver paises registrados clientes registrados, ciudades registradas etc..
+Este proyecto tiene funciones como, crear pais, ciudades, cliente, etc, ver paises registrados clientes registrados, ciudades registradas etc.. funciones como registros.. entre otras mas funciones.
 
 - Crear, Leer, Modificar y Eliminar (CRUD) para cada entidad
 - Listado y búsqueda de registros
